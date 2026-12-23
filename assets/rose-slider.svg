@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="leaf" x2="0.6" y2="1">
+      <stop stop-color="#aac68c"/><stop offset="1" stop-color="#456147"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="47%" cy="37%" r="62%">
+      <stop stop-color="#972c51"/><stop offset=".42" stop-color="#c5456a"/>
+      <stop offset=".8" stop-color="#f291a5"/><stop offset="1" stop-color="#d9557d"/>
+    </radialGradient>
+    <linearGradient id="fold" x2=".28" y2="1">
+      <stop stop-color="#ffebdb"/><stop offset=".32" stop-color="#ffb5bb"/>
+      <stop offset=".75" stop-color="#ed7290"/><stop offset="1" stop-color="#b33960"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#leaf)">
+    <path d="M25 42C16 39 15 48 3 33q12-5 22 9Z"/>
+    <path d="M23 45Q28 29 44 31q-4 14-21 14Z"/>
+  </g>
+  <path fill="none" stroke="#f8efc5" d="M24 43l-12-7m12 7 11-7"/>
+  <g stroke="#ffefdf" stroke-width=".75" stroke-linejoin="round">
+    <path fill="url(#bloom)" d="M7 25Q1 8 15 9C20-1 35 4 36 10q10 .5 6 13-1 10-10 12Q18 48 7 25Z"/>
+    <path fill="url(#fold)" d="M7 26Q3 6 20 9C30 10 34 21 32 24Q22 6 7 26Z"/>
+    <path fill="url(#fold)" d="M13 25Q28 29 36 10q13 14-4 20Q20 35 13 25Z"/>
+    <path fill="url(#fold)" d="M5 19q13-8 22 4C13 20 21 34 33 35 11 47 5 19Z"/>
+    <path fill="url(#fold)" d="M13 30Q24 35 42 21c-2 17-17 26-29 9Z"/>
+    <path fill="none" stroke="#ffb9bc" stroke-width="1.25" d="M17 15c2-6 15-6 15 5m-8-4q5 1 4 4"/>
+  </g>
+</svg>
