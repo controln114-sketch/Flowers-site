@@ -1,0 +1,57 @@
+Голубой лепесток и фактура лепестков для 3D · OpenAI ImageGen · WebP
+../scroll-petal.webp
+Use case: precise-object-edit. Make a strictly color-only adjustment to this isolated cherry-red rose petal, used as the tiny slider thumb of a florist website. Change all red, burgundy and tan pigment to the site's sky-blue palette, using #5BB0F4 as the main luminous blue, #77C3FA and #A1D9FD as the illuminated areas, and tonal blue shadows around #367FB9. It should read as clear daylight blue at 24–44 pixels. Preserve the precise original outline, point, proportions, rotation, single curled edge, visible veins, velvety texture, contrast, framing, and location. Keep a clean genuinely transparent background and preserve the original alpha silhouette. No backing, border, outline, external shadow, extra elements, or text.
+
+Промпт исходного вишнёвого лепестка
+Use case: photorealistic-natural. Generate a single simple deep cherry-red garden rose petal as an isolated small UI cutout. The petal lies upright as seen from above, with a round, softly irregular broad lip, a narrow tapered point lower left, one gentle rolled edge and delicate natural veining. Use rich cherry and burgundy red shading, brighter wine-red catching the light near the rim, subtle velvet texture. Clearly one petal and one simple readable silhouette, visually clean at 25 pixels. Square image with the petal occupying 78 percent, centered, genuine transparent background with clean alpha. No flower head, no leaves, no white badge or outline, no lettering, no cast shadow outside the petal.
+
+../petal-detail.js
+Use case: photorealistic-natural. A strict square 2-by-2 material reference sheet of four distinct real flower-petal tissues, cross-polarised macro photographic texture for a 3D florist renderer. Every quadrant is a close-up of interior petal tissue filling its full allotted area, high-resolution natural biological fibers, very gentle large-scale pigment variation, completely diffuse illumination. Upper left raspberry pink garden rose with soft fine velvet veins, upper right pale apricot ivory peony with wrinkled thin irregular fibers, lower left butter yellow tulip with long parallel elegant fine veins, lower right lilac violet bearded iris with slightly branching longitudinal veins. Veins generally run upwards within each quadrant, preserve fine organic details. Edge to edge tissue, no entire petals, no curved silhouette, no directional shadows, no objects, no waterdrops or speckling, no ornament, no lines, no grid gaps, no names or text. The four quadrants meet directly at the exact horizontal and vertical midlines.
+
+Палитры лепестков и прежняя роза для ползунка · OpenAI ImageGen · WebP
+roses.webp
+Use case: photorealistic-natural. Create a 3:2 wide editorial macro photograph for a florist’s interactive colour palette. Velvet garden roses and a few soft peony petals fill the entire image edge to edge, seen very close from just above, as a natural arrangement of real fresh cut flower heads. Compose distinct, broad sampling areas: natural rich raspberry-rose around middle left, warm coral-pink and salmon peach near middle right, and pale warm blush or creamy pink higher toward center and right. At least three recognizable rose hearts with organic layering and air in the folds. True-to-life horticultural color, soft diffused morning daylight, petal fibers, slight translucent edges, gentle folds and tonal detail. Exclusively floral hues throughout every edge: absolutely no green, no stems, no foliage, no props, no visible neutral backdrop, no text, no marks, no border. Beautiful natural photograph without artificial glow or heavy saturation.
+
+irises.webp
+Use case: photorealistic-natural. Create a wide 3:2 editorial macro photograph for a florist’s interactive colour palette, a richly textured close view of real fresh bearded iris blooms and soft violet petals, flowers entirely filling the frame, no other elements. Clearly different broad sampling areas: rich true iris violet left of center, pale cool lilac toward center, and real periwinkle blue and mauve toward center right and upper right. Organic folded iris petals with characteristic veins, a few minute rain droplets, mixed size and gentle diffuse daylight. Delicate natural contrast and colors a florist could actually sell. Fill the image with flower petals from edge to edge; no foliage, no green pixels, no visible stems, no vase, no background objects, no white border, no text.
+
+tulips.webp
+Use case: photorealistic-natural. Create a 3:2 wide editorial macro photograph for an interactive florist colour palette. Real tulip heads fill the entire horizontal photograph, overlapping softly, seen up close in diffused warm morning light. Several different cultivars show genuinely natural shades: broad butter yellow and golden yellow near left and upper left, warm apricot peach and soft orange in the middle and right, ivory and cream toward lower center, a little fresh coral toward the far right. Fine veins and translucent petal edges, a few crisp natural folds, tiny variations and dimensional shadows, no severe clipping. No visible green, no stems or foliage anywhere, no props, no table or scene behind the petals, edge-to-edge flowers only. No text, logo, or frame.
+
+../scroll-rose.webp
+Use case: photorealistic-natural. A single fully open, fresh English garden rose head in naturally deep raspberry pink with delicate lighter carnation-pink edges, photographed directly face-on from above as an isolated small UI cutout. The round rosette should fill about 82 percent of a square composition, with a large crisp spiral centre, layered irregular velvety petals, soft natural daylight and realistic microtexture. Keep the silhouette simple and legible when displayed at 38 pixels. No stem, leaves, extras, framing, base disc, text, watermarks or cast shadow outside the flower. Genuinely transparent background with clean alpha around the whole rose; preserve the flower's volume and color.
+
+Небесная тема · OpenAI ImageGen · WebP
+sky-sunset.webp — закат над морем с розовыми и коралловыми облаками
+sky-garden.webp — ирисы, ярко-розовые цветы и зелень после дождя
+sky-morning.webp — жёлтые и оранжевые цветы на утреннем лугу
+../cloudbank.webp — белые кучевые облака в голубом небе
+
+Промпты ImageGen
+sky-sunset.webp
+Use case: photorealistic-natural. Generate a wide landscape 3:2 editorial photograph for the interactive color picker of a florist website. A deeply vivid radiant sunset over a low, distant sea horizon, the sky fills the frame with richly layered billowing coral, rose-magenta, apricot and orange clouds and a touch of clear violet-blue overhead. Reflected sunset colors in the water in the bottom fifth. Real atmosphere and luminous textures, like a professionally exposed fine-art travel photograph, with a large sweep of vivid peach toward center right and magenta toward center left at different heights, no dark silhouettes dominating. Generous colorful areas across the center for sampling. Full bleed, no text, no marks, no flowers, no borders.
+
+sky-garden.webp
+Use case: photorealistic-natural. Generate a wide landscape 3:2 premium editorial macro photograph for the interactive color picker of a florist website. A rain-fresh flower garden full of vibrant purple iris and violet-blue flowers, fresh glossy emerald and lime-green leaves and a few bright fuchsia-pink blooms in natural contrast, many small droplets in soft morning sunlight. Use clear large fields of green around lower left, rich purple-blue near center and azalea pink toward upper right. Natural botanically convincing textures and a rich lively range of saturated colors, luminous mids, details in the shadows, no gray haze. Full bleed photo, no frames, no writing, no logos.
+
+sky-morning.webp
+Use case: photorealistic-natural. Generate a wide landscape 3:2 editorial photograph for the interactive color picker of a florist website. A bright sunny morning with golden-yellow calendula and coral-orange wildflowers in a lush meadow, front petals glowing in mild backlight, clear soft sky-blue bokeh and fresh spring green beyond, some warm cream-white flowers. Large fields of distinct colorful yellows near left-center, clear sky blue toward upper center, and orange-coral near right-center for color sampling. Brilliant fresh natural colors, professionally exposed, realistic botanical detail and no overblown white areas. Full bleed, no text, no marks, no borders.
+
+../cloudbank.webp
+Use case: photorealistic-natural. Wide landscape 3:2 full-bleed photographic background for the transition from a sky-blue website hero into a white section. A clear joyful light cyan-blue open sky fills the upper 45 percent of the photograph, very soft feathery wisps at edges. A broad continuous dense bank of sunlit fluffy white cumulus clouds across the full width in the lower half, rising into the blue in softly sculpted asymmetrical billows. Luminous silky white clouds and pale cold blue shadows, no dark contrast or clipped edges. Fresher blue in top half, almost entirely luminous white at the very bottom. Very well exposed, natural photographic shapes and added atmospheric depth, dreamy but believable. Clean composition without horizon, ground, sun disc, aircraft, objects, text or watermark. No graphic or illustration.
+
+
+Исходные фотографии Velora · Pexels · JPEG 1320 × 880
+https://www.pexels.com/license/
+
+sunset.jpg — «Закат»
+Kien Virak · Calm Ocean during Golden Hour
+https://www.pexels.com/photo/calm-ocean-during-golden-hour-7146768/
+
+garden.jpg — «Сад после дождя»
+Wyxina Tresse · A close up of a pink garden rose with rain drops
+https://www.pexels.com/photo/a-close-up-of-a-pink-garden-rose-with-rain-drops-20321029/
+
+morning.jpg — «Утренний свет»
+Zetong Li · Meadow of Sunflowers
+https://www.pexels.com/photo/meadow-of-sunflowers-1911869/
